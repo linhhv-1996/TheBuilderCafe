@@ -1,49 +1,92 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>thebuilder.cafe — a personal blog of notes & reflections</title>
-  <meta name="description" content="A quiet place where I share thoughts across software, product, and life. Simple, honest, and occasionally useful." />
-  <meta property="og:title" content="thebuilder.cafe — notes & reflections" />
-  <meta property="og:description" content="A quiet place where I share thoughts across software, product, and life." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://thebuilder.cafe" />
-  <meta name="theme-color" content="#0ea5e9" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>thebuilder.cafe — currently building</title>
+    <meta name="description"
+        content="A personal space for simple notes and reflections. Currently building thebuilder.cafe." />
+    <meta property="og:title" content="thebuilder.cafe — currently building" />
+    <meta property="og:description" content="A personal space for simple notes and reflections." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://thebuilder.cafe" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html,
+        body {
+            height: 100%;
+        }
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    /* subtle background grid (very light) */
-    body { background-image: radial-gradient(rgba(0,0,0,0.035) 1px, transparent 1px); background-size: 16px 16px; }
-  </style>
+        body {
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        }
+    </style>
 </head>
-<body class="antialiased text-slate-900 selection:bg-sky-200 selection:text-slate-900">
-  <main class="min-h-screen flex items-center justify-center px-6">
-    <div class="w-full max-w-2xl">
-      <!-- header / wordmark -->
-      <header class="mb-10 flex items-center justify-between">
-        <a href="#" class="group inline-flex items-center gap-2">
-          <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-sky-500 text-white font-semibold">tb</span>
-          <span class="font-semibold tracking-tight text-lg">thebuilder<span class="text-slate-400">.cafe</span></span>
-        </a>
-      </header>
 
-      <!-- hero -->
-      <section class="rounded-3xl border border-slate-200 bg-white/80 p-8 shadow-sm">
-        <h1 class="text-3xl md:text-4xl font-semibold tracking-tight leading-tight">A small personal blog.</h1>
-        <p class="mt-3 text-slate-600">Notes, reflections, and half-formed ideas across software, product, and life. I publish when it’s ready—not as a timeline, not as a performance.</p>
-        <p class="mt-2 text-slate-600">If something here saves you time or sparks a thought, that’s a win.</p>
-      </section>
-
-      <!-- tiny foot -->
-      <footer class="mt-10 mb-6 text-center text-sm text-slate-500">
-        <div>© <span id="year"></span> thebuilder.cafe — made simply with HTML + Tailwind</div>
-      </footer>
+<body class="antialiased text-slate-900">
+    <!-- background aesthetics -->
+    <div class="pointer-events-none fixed inset-0 -z-10">
+        <div class="absolute -top-24 -left-20 h-80 w-80 rounded-full bg-sky-200 blur-3xl opacity-40"></div>
+        <div class="absolute -bottom-24 -right-20 h-80 w-80 rounded-full bg-cyan-200 blur-3xl opacity-40"></div>
+        <div class="absolute inset-0"
+            style="background-image: radial-gradient(rgba(2,6,23,0.03) 1px, transparent 1px); background-size: 16px 16px;">
+        </div>
     </div>
-  </main>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+    <main class="min-h-screen flex items-center justify-center px-6">
+        <div class="w-full max-w-3xl">
+            <header class="mb-12 flex items-center justify-between">
+                <a href="#" class="inline-flex items-center gap-2">
+                    <span
+                        class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-sky-500 text-white font-semibold">tb</span>
+                    <span class="font-semibold tracking-tight text-xl">thebuilder<span
+                            class="text-slate-400">.cafe</span></span>
+                </a>
+                <nav class="hidden sm:flex items-center gap-4 text-sm text-slate-600">
+                    <span class="rounded-full border border-slate-200 px-3 py-1">currently building</span>
+                </nav>
+            </header>
+
+            <section class="relative overflow-hidden rounded-3xl border border-slate-200 bg-white/80 p-10 shadow-sm">
+                <div
+                    class="mb-4 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/60 px-3 py-1 text-xs text-slate-600">
+                    <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+                    <span>Site is in progress — soft‑launch</span>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-semibold tracking-tight leading-tight">Simple notes & reflections.
+                </h1>
+                <p class="mt-4 text-slate-600 max-w-2xl">A quiet place where I write what I’m learning and
+                    thinking—about anything. No timelines. No play‑by‑play. Just pieces that feel ready.</p>
+
+                <div class="mt-8 flex flex-wrap items-center gap-3">
+                    <a href="#"
+                        class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-slate-900 text-white px-4 py-2 text-sm font-medium hover:opacity-90 disabled:opacity-60"
+                        aria-disabled="true">Read notes (soon)</a>
+                    
+                </div>
+
+                <div class="mt-8 text-sm text-slate-500">No niche. I write what I think—whatever feels worth capturing.
+                </div>
+                <div class="mt-1 text-sm text-slate-700">Software, product, solo building</div>
+
+
+
+            </section>
+
+            <footer class="mt-12 mb-6 text-center text-sm text-slate-500">
+                <div>© <span id="year"></span> thebuilder.cafe • built with HTML + Tailwind</div>
+            </footer>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
 </body>
+
 </html>
